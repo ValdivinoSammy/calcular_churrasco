@@ -30,6 +30,6 @@ function calcular() {
     document.getElementById("resultado").innerHTML = '<h2>Recursos Necessário</h2>'
         + '<p>' + totalCarne + ' Kg de Carne</p>'
         + '<p>' + totalCerveja + ' Latas de Cerveja</p>'
-        + '<p>' + totalPets + ' Pets de Bebida</p>'
+        + '<p>' + totalPets + ' Pets 2L de Bebida</p>'
 
 }
